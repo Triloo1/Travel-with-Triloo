@@ -1,0 +1,117 @@
+body {
+  background-color: #EEF0F3;
+  color: #334155;
+}
+#hero {
+  background-image: url("meghalaya.jpg");
+  background-size: cover;
+  background-position: center;
+  color: whitesmoke;
+}
+h2, h3 {
+  color: #0F172A;
+}
+a {
+  color: rgb(#2563EB);
+}
+.navbar {
+  background-color:white;
+}
+.section {
+  background-color: white;
+}
+#quote {
+  background-color: #0F172A;
+  color: white;
+}
+#subscribe {
+  background-color: #E0EAFF;
+}
+.card {
+  background-color: #F8FAFC;
+}
+.card {
+  display: flex;
+  flex-direction: column;
+}
+
+.card img {
+  display: block;
+  width: 100%;
+  float: none;
+}
+
+.badge {
+  align-self: flex-start;
+  margin-top: 8px;
+}
+.card img { display: block; border: 4px solid black; border-radius: 6px; }
+.country {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+/* 1. Center & bold "Favorite places" */
+#places h2 {
+  text-align: center;
+  font-weight: bold;
+}
+
+/* 2. 3-column grid */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.card {
+  position: relative;
+}
+
+/* 3. Same height for all images so text lines up straight */
+.card img {
+  display: block;
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border: 2px solid #000;
+  border-radius: 6px;
+}
+
+/* 4. Float "Top pick" / "New" on the image so it doesn't push Italy down */
+.badge {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background: #fff;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 12px;
+}
+
+.country {
+  font-size: 20px;
+  font-weight: bold;
+  margin: 10px 0 2px;
+}
+
+.card h3 {
+  font-size: 15px;
+  font-weight: 600;
+  margin: 0 0 8px;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  text-align: left;
+  padding: 12px 16px;
+  border-bottom: 1px solid #ddd;
+}
