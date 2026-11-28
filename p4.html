@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Wander, a Travel Journal</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;600;800&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="p5.css"
+</head>
+<body>
+
+  <nav class="navbar">
+    <a class="logo" href="#">Wander</a>
+    <a class="active" href="#places">Places</a>
+    <a href="#itinerary">Trips</a>
+    <a href="#packing">Packing</a>
+    <a href="#subscribe">Subscribe</a>
+  </nav>
+
+  <header id="hero">
+    <p class="kicker">A travel journal</p>
+    <h1>See the world, one city at a time</h1>
+    <p>Stories, tips and photos from Triloo trips around the world.</p>
+    <a class="button" href="#places">Start exploring</a>
+  </header>
+
+  <main>
+    <section class="section" id="story">
+      <h2>Why I travel</h2>
+      <p class="intro">In june i bought a backpack, and took a train to the mountains. I have not stopped since.</p>
+      <p>Here I share the places I love, what I pack, and how to plan a trip without stress.</p>
+    </section>
+
+    <section class="section" id="places">
+      <h2>Favorite places</h2>
+      <div class="cards">
+        <div class="card">
+          <img src="ladakh.jpeg" alt="Cinque Terre" height="400px">
+          <span class="badge">Top pick</span>
+          <p class="city">ladakh</p>
+          <h3>MOUNTAIN PEAKS</h3>
+          <p>Top mountains peaks.</p>
+        </div>
+        <div class="card">
+          <img src="ABC2.jpeg" alt="ABC" height="400px">
+          <p class="country">ABC,Nepal</p>
+          <h3>Nepal</h3>
+          <p>omelette for breakfast, and star gazing at night.</p>
+        </div>
+        <div class="card">
+          <img src="puri.jpeg" alt="INDIA">
+          <p class="country">PURI</p>
+          <h3>INDIA</h3>
+          <p>Shree Jagannatha Temple Puri.</p>
+        </div>
+        <div class="card">
+          <img src="kashmir.jpeg" alt="INDIA">
+          <span class="country">Kashmir</span>
+          <p class="country">INDIA</p>
+          <h3></h3>
+          <p>Clean air, green valleys, and snow in december.</p>
+        </div>
+        <div class="card">
+          <img src="indhradhar.jpeg" alt="INDIA">
+          <p class="country">Indrahar Pass</p>
+          <h3>Dharamshala
+       Town in Himachal Pradesh</h3>
+          <p>Trek,snow mountains.</p>
+        </div>
+        <div class="card">
+          <img src="meghalaya.jpg" alt="INDIA">
+          <p class="country">Meghalaya</p>
+          <h3>Place in INDIA</h3>
+          <p>living root bridges, crystal-clear rivers, waterfalls.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="itinerary">
+      <h2>LADAKH in 7 days</h2>
+      <table>
+        <tr><th>Day</th><th>Place</th><th>Do not miss</th></tr>
+        <tr><td>1</td><td>leh</td><td>Arrive in Leh & Acclimatize</td></tr>
+        <tr><td>2</td><td>leh market</td><td>Hall of Fame, Leh Palace, Shanti Stupa</td></tr>
+        <tr><td>3</td><td>Sham Valley Excursion</td><td>Gurudwara Pathar Sahib, Magnetic Hill, and Sangam</td></tr>
+        <tr><td>4</td><td>Leh to Nubra Valley via Khardung La</td><td> Diskit Monastery, Hunder Sand Dunes</td></tr>
+        <tr><td>5</td><td>Nubra Valley to Pangong Tso</td><td>stay at  Pangong lake</td></tr>
+        <tr><td>6</td><td>Pangong Tso to Leh via Chang La</td><td>stay at  Thiksey Monastery and Shey Palace</td></tr>
+        <tr><td>7</td><td>Departure</td><td>After breakfast for your flight home</td></tr> 
+      </table>
+    </section>
+
+    <section class="section" id="packing">
+      <h2>My packing list</h2>
+      <ul class="checklist">
+        <li>Camera</li>
+        <li>Adapter</li>
+        <li>Good shoes</li>
+        <li>Desire to go</li>
+        <li>Rain jacket</li>
+      </ul>
+    </section>
+
+    <section class="section" id="quote">
+      <blockquote>One must travel to learn.</blockquote>
+      <p class="author">Trilo</p>
+    </section>
+
+    <section class="section" id="subscribe">
+      <h2>Get new stories</h2>
+      <p>One email a month. No spam, only travel.</p>
+      <form action="/action_page.php">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" placeholder="Your name">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="you@example.com">
+        <input type="submit" value="Subscribe">
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>Thanks for visiting.</p>
+  </footer>
